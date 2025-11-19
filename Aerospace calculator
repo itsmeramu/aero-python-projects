@@ -1,0 +1,7 @@
+import numpy as np
+
+fuel_burn = np.array([245, 250, 260, 255, 248, 300, 310])  # kg/hour readings
+
+print("Average Fuel Burn:", np.mean(fuel_burn))
+print("Max Fuel Burn Spike:", np.max(fuel_burn))
+print("Fuel Burn Variation:", np.std(fuel_burn))
